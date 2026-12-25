@@ -38,6 +38,6 @@ Some phone brands (Xiaomi, Oppo, Vivo, Realme, OnePlus, Samsung) stop background
 ## Build the APK without Android Studio (GitHub)
 
 1. Create a free account at github.com and make a new repository.
-2. Upload everything in this folder. The hidden `.github` folder must be included. If it is missing, choose Add file > Create new file, name it `.github/workflows/build.yml`, and paste in the contents of `github-build-workflow.yml`.
+2. Upload everything in this folder. The hidden `.github` folder must be included. If it is missing, open `.github/workflows/build.yml` in this repo, copy it, and add it to yours as a new file at the same path.
 3. Open the Actions tab and wait for "Build Laksh APK" to finish (about 5 minutes).
 4. Open the finished run, download `Laksh-APK`, unzip it, and send `app-debug.apk` to your phone.
